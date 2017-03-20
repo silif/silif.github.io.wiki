@@ -1,4 +1,4 @@
-- 一个轮播：[文字](https://silif.github.io/slide/)
+- 一个轮播：[文字](https://silif.github.io/slide)
 - 一个轮播：[图片](https://silif.github.io/demos/carousel/)
 - react-todo:[todo](https://silif.github.io/demos/react-todo)
 - vuejs-demo:[start vue](https://silif.github.io/demos/startvue/)
